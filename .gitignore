@@ -1,0 +1,6 @@
+﻿target/
+*.class
+sources.txt
+.idea/
+.vscode/
+.DS_Store
